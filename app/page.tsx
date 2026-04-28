@@ -98,7 +98,7 @@ export default function Home() {
           </p>
 
           <p className="font-bold text-xl mb-4">
-            ¥1,200〜¥1,500
+            ¥1,600円
           </p>
 
           <a href="https://niigatacharm.base.shop" target="_blank"
